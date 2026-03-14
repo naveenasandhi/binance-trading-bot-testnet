@@ -1,0 +1,48 @@
+2026-03-14T21:41:54 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-14T21:41:54 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2026-03-14T21:56:30 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-14T21:56:30 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2026-03-14T21:56:30 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binance.vision:443
+2026-03-14T21:56:30 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-03-14T21:56:30 | DEBUG    | client | Binance Futures Testnet client initialised (base=https://testnet.binancefuture.com).
+2026-03-14T21:56:30 | INFO     | client | Placing futures order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-14T21:56:30 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-03-14T21:56:30 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?quantity=0.01&side=BUY&symbol=BTCUSDT&timestamp=1773505590479&type=MARKET&signature=76895f259e20d8a3673ad40a2f22afe2cd4425bed5e5e980356f925e914eebe7 HTTP/1.1" 401 69
+2026-03-14T21:56:30 | ERROR    | client | Binance API error | code=401 msg='Invalid API-key, IP, or permissions for action' params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-14T21:56:30 | ERROR    | __main__ | Order failed | reason=Binance API error 401: Invalid API-key, IP, or permissions for action
+2026-03-14T22:00:00 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-14T22:00:00 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2026-03-14T22:00:00 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binance.vision:443
+2026-03-14T22:00:01 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-03-14T22:00:01 | DEBUG    | client | Binance Futures Testnet client initialised (base=https://testnet.binancefuture.com).
+2026-03-14T22:00:01 | INFO     | client | Placing futures order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-14T22:00:01 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "POST /api/v3/order HTTP/1.1" 200 330
+2026-03-14T22:00:01 | INFO     | client | Order placed successfully | response={'symbol': 'BTCUSDT', 'orderId': 17063559, 'orderListId': -1, 'clientOrderId': '6K4GOIz72q0yExH8HX5Oz5', 'transactTime': 1773505801327, 'price': '0.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '706.62750000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'workingTime': 1773505801327, 'fills': [{'price': '70662.75000000', 'qty': '0.01000000', 'commission': '0.00001000', 'commissionAsset': 'BTC', 'tradeId': 2881761}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-14T22:00:01 | INFO     | __main__ | Order completed successfully | order_id=17063559 status=FILLED
+2026-03-14T22:00:12 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=45000.0
+2026-03-14T22:00:12 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0}
+2026-03-14T22:00:12 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binance.vision:443
+2026-03-14T22:00:12 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-03-14T22:00:12 | DEBUG    | client | Binance Futures Testnet client initialised (base=https://testnet.binancefuture.com).
+2026-03-14T22:00:12 | INFO     | client | Placing futures order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+2026-03-14T22:00:13 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "POST /api/v3/order HTTP/1.1" 200 337
+2026-03-14T22:00:13 | INFO     | client | Order placed successfully | response={'symbol': 'BTCUSDT', 'orderId': 17063596, 'orderListId': -1, 'clientOrderId': 'nuwZDTxCZGnULo5jTkr695', 'transactTime': 1773505813306, 'price': '45000.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '706.62740000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773505813306, 'fills': [{'price': '70662.74000000', 'qty': '0.01000000', 'commission': '0.70662740', 'commissionAsset': 'USDT', 'tradeId': 2881768}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-14T22:00:13 | INFO     | __main__ | Order completed successfully | order_id=17063596 status=FILLED
+2026-03-14T22:16:29 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-14T22:16:29 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01, 'price': None}
+2026-03-14T22:16:29 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binance.vision:443
+2026-03-14T22:16:30 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-03-14T22:16:30 | DEBUG    | client | Binance Futures Testnet client initialised (base=https://testnet.binancefuture.com).
+2026-03-14T22:16:30 | INFO     | client | Placing futures order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-14T22:16:30 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "POST /api/v3/order HTTP/1.1" 200 329
+2026-03-14T22:16:30 | INFO     | client | Order placed successfully | response={'symbol': 'BTCUSDT', 'orderId': 17068852, 'orderListId': -1, 'clientOrderId': 'wdnHQjcLp7sW6tVc7NLreu', 'transactTime': 1773506790253, 'price': '0.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '706.33520000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'workingTime': 1773506790253, 'fills': [{'price': '70633.52000000', 'qty': '0.01000000', 'commission': '0.00001000', 'commissionAsset': 'BTC', 'tradeId': 2882363}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-14T22:16:30 | INFO     | __main__ | Order completed successfully | order_id=17068852 status=FILLED
+2026-03-14T22:16:42 | INFO     | __main__ | CLI invoked | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=45000.0
+2026-03-14T22:16:42 | INFO     | orders | Validated order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0}
+2026-03-14T22:16:42 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binance.vision:443
+2026-03-14T22:16:43 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-03-14T22:16:43 | DEBUG    | client | Binance Futures Testnet client initialised (base=https://testnet.binancefuture.com).
+2026-03-14T22:16:43 | INFO     | client | Placing futures order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+2026-03-14T22:16:43 | DEBUG    | urllib3.connectionpool | https://testnet.binance.vision:443 "POST /api/v3/order HTTP/1.1" 200 336
+2026-03-14T22:16:43 | INFO     | client | Order placed successfully | response={'symbol': 'BTCUSDT', 'orderId': 17068901, 'orderListId': -1, 'clientOrderId': 'x0uxWYacBKM4Cv4bb8SN4M', 'transactTime': 1773506803270, 'price': '45000.00000000', 'origQty': '0.01000000', 'executedQty': '0.01000000', 'origQuoteOrderQty': '0.00000000', 'cummulativeQuoteQty': '706.33510000', 'status': 'FILLED', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'workingTime': 1773506803270, 'fills': [{'price': '70633.51000000', 'qty': '0.01000000', 'commission': '0.70633510', 'commissionAsset': 'USDT', 'tradeId': 2882366}], 'selfTradePreventionMode': 'EXPIRE_MAKER'}
+2026-03-14T22:16:43 | INFO     | __main__ | Order completed successfully | order_id=17068901 status=FILLED
